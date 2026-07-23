@@ -1,7 +1,10 @@
 // Write a function that returns a message using template literals.
 
 function getMessage(name, age) {
-    // Write your code here
+    const name = "afzal";
+const age = 22;
+
+return `Hello, my name is ${name} and I am ${age} years old.`;
 }
 
 // Don't change the code below
